@@ -4,34 +4,33 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 public class QuanLy {
-	private ArrayList<BienLai> ds;
+	private ArrayList<BienLai> ds123;
 
 	public QuanLy() {
-		ds = new ArrayList<BienLai>(10);
+		ds123 = new ArrayList<BienLai>(10);
 	}
 
-	public void themBienLai(BienLai bienLai) {
-		ds.add(bienLai);
+	public void themBienLai(BienLai bienLai123) {
+		ds123.add(bienLai123);
 	}
-
-	public void nhapDanhSach(Scanner sc) {
-		BienLai bienLai;
+	public void nhapDanhSach(Scanner sc123) {
+		BienLai bienLai123;
 		System.out.print("Nhap vao so luong bien lai: ");
-		int n = sc.nextInt();
-		sc.nextLine();
+		int n123 = sc123.nextInt();
+		sc123.nextLine();
 		System.out.println("Nhap vao danh sach bien lai:");
-		for (int i = 0; i < n; i++) {
-			System.out.println("Bien lai thu " + (i + 1) + " la:");
-			bienLai = new BienLai();
-			bienLai.nhapThongTin(sc);
+		for (int i123 = 0; i123 < n123; i123++) {
+			System.out.println("Bien lai thu " + (i123 + 1) + " la:");
+			bienLai123 = new BienLai();
+			bienLai123.nhapThongTin(sc123);
 
-			themBienLai(bienLai);
+			themBienLai(bienLai123);
 		}
 	}
 	public void hienThiDanhSach() {
-		for (int i = 0; i < ds.size(); i++) {
-			System.out.println("Bien lai thu " + (i + 1) + " la:");
-			ds.get(i).hienThiThongTin();
+		for (int i123 = 0; i123 < ds123.size(); i123++) {
+			System.out.println("Bien lai thu " + (i123 + 1) + " la:");
+			ds123.get(i123).hienThiThongTin();
 			System.out.println();
 		}
 	}

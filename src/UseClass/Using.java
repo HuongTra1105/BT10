@@ -1,21 +1,20 @@
 package UseClass;
 
 import java.util.Scanner;
-
 import BuildClass.QuanLy;
 
 public class Using {
 
 	public static void main(String[] args) {
-		Scanner sc = new Scanner(System.in);
+		Scanner sc123 = new Scanner(System.in);
 
-		QuanLy ql = new QuanLy();
-		ql.nhapDanhSach(sc);
+		QuanLy ql123 = new QuanLy();
+		ql123.nhapDanhSach(sc123);
 
 		System.out.println("Danh sach bien lai cua cac ho gia dinh la:");
-		ql.hienThiDanhSach();
+		ql123.hienThiDanhSach();
 
-		sc.close();
+		sc123.close();
 	}
 
 }
